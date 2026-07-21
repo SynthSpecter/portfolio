@@ -1,100 +1,360 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!doctype html>
+<html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Signal Archive, le portfolio bilingue de SynthSpecter et de ses projets web synthwave."
+    />
+    <meta name="theme-color" content="#08090d" />
+    <title>SynthSpecter | Signal Archive</title>
 
-<head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Mon Portfolio Synthwave</title>
-   <!-- Lien vers la police Google Font -->
-   <!-- Link to Google Font -->
-   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-   <!-- Lien vers notre fichier CSS externe -->
-   <!-- Link to our external CSS file -->
-   <link rel="stylesheet" href="styles/style.css">
-</head>
+    <!-- FR : Le portfolio reste autonome et ne charge aucune ressource distante. -->
+    <!-- EN: The portfolio stays self-contained and loads no remote resource. -->
+    <link rel="stylesheet" href="styles/style.css" />
 
-<body>
-   <!-- En-tête avec le titre du portfolio -->
-   <!-- Header with the portfolio title -->
-   <header class="header">
-      <h1>Mon Portfolio Synthwave</h1>
-      <p>Bienvenue dans mon univers rétro-futuriste</p>
-      <!-- Welcome to my retro-futuristic universe -->
-   </header>
+    <script>
+      /*
+       * FR : Le thème sauvegardé est appliqué avant l'affichage pour éviter un flash.
+       * EN: The saved theme is applied before paint to avoid a visual flash.
+       */
+      try {
+        const savedTheme = localStorage.getItem('synthspecter-theme')
+        document.documentElement.dataset.theme =
+          savedTheme === 'light' ? 'light' : 'dark'
+      } catch {
+        document.documentElement.dataset.theme = 'dark'
+      }
+    </script>
+  </head>
 
-   <!-- Barre de navigation -->
-   <!-- Navigation bar -->
-   <nav class="nav">
-      <ul>
-         <li><a href="#accueil">Accueil</a></li>
-         <!-- Home -->
-         <li><a href="#projets">Projets</a></li>
-         <!-- Projects -->
-         <li><a href="#about">À propos</a></li>
-         <!-- About -->
-         <li><a href="#contact">Contact</a></li>
-         <!-- Contact -->
-      </ul>
-   </nav>
+  <body>
+    <!-- FR : Ce lien donne un accès immédiat au contenu avec le clavier. -->
+    <!-- EN: This link gives keyboard users immediate access to the content. -->
+    <a class="skip-link" href="#main-content" data-i18n="skipContent">
+      Aller au contenu
+    </a>
 
-   <!-- Section d'accueil -->
-   <!-- Home section -->
-   <section id="accueil" class="section">
-      <h2>Accueil</h2>
-      <!-- Home -->
-      <p>Bienvenue sur mon portfolio inspiré par les jeux vidéo et la synthwave.</p>
-      <!-- Welcome to my portfolio inspired by video games and synthwave. -->
-   </section>
+    <!-- FR : La navigation reste compacte et disponible pendant toute la visite. -->
+    <!-- EN: Navigation stays compact and available throughout the visit. -->
+    <header class="site-header" id="site-header">
+      <a class="brand" href="#top" aria-label="SynthSpecter">
+        <span class="brand-signal" aria-hidden="true">
+          <i></i>
+          <i></i>
+          <i></i>
+        </span>
+        <span>
+          <strong>SYNTHSPECTER</strong>
+          <small>SIGNAL ARCHIVE // 2026</small>
+        </span>
+      </a>
 
-   <!-- Section des projets -->
-   <!-- Projects section -->
-   <section id="projets" class="section">
-      <h2>Projets</h2>
-      <!-- Projects -->
-      <p>Voici quelques-uns de mes projets :</p>
-      <!-- Here are some of my projects: -->
-      <div class="project">
-         <h3>Jeu en JavaScript</h3>
-         <!-- JavaScript Game -->
-         <p>Un petit jeu inspiré par les jeux vidéo rétro.</p>
-         <!-- A small game inspired by retro video games. -->
+      <nav class="site-nav" aria-label="Navigation principale" data-i18n-aria="mainNav">
+        <a href="#featured" data-i18n="navFeatured">Sélection</a>
+        <a href="#archive" data-i18n="navArchive">Archive</a>
+        <a href="#about" data-i18n="navAbout">À propos</a>
+      </nav>
+
+      <div class="header-actions" aria-label="Réglages" data-i18n-aria="settings">
+        <button
+          class="language-button"
+          id="language-button"
+          type="button"
+          aria-label="Afficher en anglais"
+          title="Afficher en anglais"
+        >
+          <span id="current-language">FR</span>
+          <span aria-hidden="true">/</span>
+          <strong id="target-language">EN</strong>
+        </button>
+
+        <button
+          class="icon-button"
+          id="theme-button"
+          type="button"
+          aria-label="Activer le thème clair"
+          title="Activer le thème clair"
+        >
+          <span aria-hidden="true">◐</span>
+        </button>
       </div>
-      <div class="project">
-         <h3>Visualisation de données synthwave</h3>
-         <!-- Synthwave Data Visualization -->
-         <p>Une visualisation de données avec un style synthwave.</p>
-         <!-- A data visualization with a synthwave style. -->
-      </div>
-   </section>
+    </header>
 
-   <!-- Section À propos -->
-   <!-- About section -->
-   <section id="about" class="section">
-      <h2>À propos</h2>
-      <!-- About -->
-      <p>Je suis un développeur web passionné par les jeux vidéo et la synthwave.</p>
-      <!-- I am a web developer passionate about video games and synthwave. -->
-   </section>
+    <main id="main-content">
+      <!-- FR : Le premier écran place le nom et une œuvre réelle au premier plan. -->
+      <!-- EN: The first screen puts the name and a real project front and center. -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <img
+          class="hero-media"
+          src="assets/images/projects/retro-animation.png"
+          alt=""
+          width="1280"
+          height="720"
+          fetchpriority="high"
+          aria-hidden="true"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
 
-   <!-- Section Contact -->
-   <!-- Contact section -->
-   <section id="contact" class="section">
-      <h2>Contact</h2>
-      <!-- Contact -->
-      <p>Tu peux me contacter via email ou les réseaux sociaux.</p>
-      <!-- You can contact me via email or social media. -->
-   </section>
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="heroEyebrow">
+            KÉVIN // CRÉATEUR WEB INDÉPENDANT
+          </p>
+          <h1 id="hero-title">SYNTHSPECTER</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Un petit domaine numérique où la synthwave rencontre le code.
+          </p>
+          <p class="hero-copy" data-i18n="heroCopy">
+            Je transforme des idées simples en expériences locales, accessibles
+            et soigneusement documentées, à mon rythme.
+          </p>
 
-   <!-- Pied de page -->
-   <!-- Footer -->
-   <footer class="footer">
-      <p>&copy; 2023 Mon Portfolio Synthwave</p>
-      <!-- &copy; 2023 My Synthwave Portfolio -->
-   </footer>
+          <div class="hero-actions">
+            <a class="primary-link" href="#featured">
+              <span data-i18n="exploreProjects">Explorer les projets</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a
+              class="secondary-link"
+              href="https://github.com/SynthSpecter"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
 
-   <!-- Lien vers notre fichier JavaScript externe -->
-   <!-- Link to our external JavaScript file -->
-   <script src="scripts/script.js"></script>
-</body>
+        <dl class="hero-metrics">
+          <div>
+            <dt data-i18n="metricProjects">Projets restaurés</dt>
+            <dd id="project-total">15</dd>
+          </div>
+          <div>
+            <dt data-i18n="metricStack">Terrain de jeu</dt>
+            <dd>HTML / CSS / JS</dd>
+          </div>
+          <div>
+            <dt data-i18n="metricApproach">Approche</dt>
+            <dd data-i18n="metricApproachValue">LOCAL FIRST</dd>
+          </div>
+        </dl>
 
+        <a class="hero-next" href="#featured">
+          <span data-i18n="nextTransmission">Transmission suivante</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <!-- FR : La sélection éditoriale met cinq projets en scène sans les réduire à des cartes. -->
+      <!-- EN: The editorial selection stages five projects without reducing them to cards. -->
+      <section class="section-band featured-section" id="featured" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-index">01 // FOCUS</p>
+            <h2 id="featured-title" data-i18n="featuredTitle">Signaux en vedette</h2>
+          </div>
+          <p data-i18n="featuredIntro">
+            Cinq projets qui racontent le mieux mon terrain d’exploration actuel.
+          </p>
+        </div>
+
+        <article
+          class="feature-stage"
+          id="feature-stage"
+          tabindex="0"
+          aria-labelledby="feature-title"
+          data-testid="feature-stage"
+        >
+          <figure class="feature-media">
+            <img
+              id="feature-image"
+              src="assets/images/projects/retro-animation.png"
+              alt="Aperçu de Synthverse"
+              width="1280"
+              height="720"
+            />
+            <figcaption>
+              <span id="feature-sequence">01 / 05</span>
+              <span id="feature-category">EXPÉRIENCE</span>
+            </figcaption>
+          </figure>
+
+          <div class="feature-copy">
+            <p class="feature-kicker" id="feature-kicker">RETRO ANIMATION</p>
+            <h3 id="feature-title">Synthverse</h3>
+            <p class="feature-description" id="feature-description">
+              Une anthologie animée qui réunit tout l’univers SynthSpecter.
+            </p>
+            <ul class="tag-list" id="feature-tags" aria-label="Technologies"></ul>
+
+            <a
+              class="project-link"
+              id="feature-link"
+              href="https://github.com/SynthSpecter/retro-animation"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span data-i18n="viewRepository">Voir le dépôt</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <div class="feature-controls" aria-label="Projets en vedette" data-i18n-aria="featuredControls">
+              <button
+                class="icon-button"
+                id="feature-previous"
+                type="button"
+                aria-label="Projet précédent"
+                title="Projet précédent"
+              >
+                <span aria-hidden="true">←</span>
+              </button>
+              <div class="feature-tabs" id="feature-tabs"></div>
+              <button
+                class="icon-button"
+                id="feature-next"
+                type="button"
+                aria-label="Projet suivant"
+                title="Projet suivant"
+              >
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- FR : L'archive permet de rechercher et filtrer tous les projets restaurés. -->
+      <!-- EN: The archive lets visitors search and filter every restored project. -->
+      <section class="section-band archive-section" id="archive" aria-labelledby="archive-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-index">02 // INDEX</p>
+            <h2 id="archive-title" data-i18n="archiveTitle">Archive des projets</h2>
+          </div>
+          <p data-i18n="archiveIntro">
+            Jeux, outils et expériences, tous construits en JavaScript vanilla.
+          </p>
+        </div>
+
+        <div class="archive-toolbar">
+          <div class="search-field">
+            <label for="project-search" data-i18n="searchLabel">Rechercher</label>
+            <input
+              id="project-search"
+              type="search"
+              placeholder="Nom, fonction ou technologie"
+              data-i18n-placeholder="searchPlaceholder"
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filtrer les projets" data-i18n-aria="filterProjects">
+            <button class="filter-button is-active" type="button" data-filter="all" data-i18n="filterAll" aria-pressed="true">
+              Tout
+            </button>
+            <button class="filter-button" type="button" data-filter="game" data-i18n="filterGames" aria-pressed="false">
+              Jeux
+            </button>
+            <button class="filter-button" type="button" data-filter="tool" data-i18n="filterTools" aria-pressed="false">
+              Outils
+            </button>
+            <button class="filter-button" type="button" data-filter="experience" data-i18n="filterExperiences" aria-pressed="false">
+              Expériences
+            </button>
+          </div>
+        </div>
+
+        <p class="archive-count" id="archive-count" aria-live="polite">15 projets</p>
+        <div class="project-grid" id="project-grid"></div>
+        <p class="empty-state" id="empty-state" hidden data-i18n="emptyState">
+          Aucun signal ne correspond à cette recherche.
+        </p>
+      </section>
+
+      <!-- FR : Le texte reprend l'esprit du README de profil GitHub. -->
+      <!-- EN: This copy carries the spirit of the GitHub profile README. -->
+      <section class="section-band about-section" id="about" aria-labelledby="about-title">
+        <div class="about-intro">
+          <p class="section-index">03 // OPERATOR</p>
+          <h2 id="about-title" data-i18n="aboutTitle">
+            Apprendre librement. Construire avec soin.
+          </h2>
+          <p data-i18n="aboutCopy">
+            Je suis Kévin, alias SynthSpecter. Passionné par les univers chill et
+            rétro-futuristes, je crée des projets web par plaisir et j’avance à
+            mon propre rythme, loin des cadres rigides.
+          </p>
+        </div>
+
+        <div class="principles">
+          <article>
+            <span>01</span>
+            <h3 data-i18n="principleLocalTitle">Local d’abord</h3>
+            <p data-i18n="principleLocalCopy">
+              Des outils qui respectent les données et restent utilisables sans compte.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3 data-i18n="principleClearTitle">Comprendre le code</h3>
+            <p data-i18n="principleClearCopy">
+              Une structure lisible et des commentaires bilingues pour continuer à apprendre.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3 data-i18n="principleMoodTitle">Une ambiance utile</h3>
+            <p data-i18n="principleMoodCopy">
+              L’esthétique synthwave accompagne chaque usage au lieu de le masquer.
+            </p>
+          </article>
+        </div>
+
+        <blockquote data-i18n="profileQuote">
+          « Je travaille peu, mais avec efficacité : chaque ligne de code compte. »
+        </blockquote>
+      </section>
+
+      <!-- FR : Le contact reste volontairement simple et mène au profil public. -->
+      <!-- EN: Contact intentionally stays simple and leads to the public profile. -->
+      <section class="contact-band" id="contact" aria-labelledby="contact-title">
+        <p class="section-index">04 // UPLINK</p>
+        <h2 id="contact-title" data-i18n="contactTitle">Ouvrir le prochain signal.</h2>
+        <p data-i18n="contactCopy">
+          Un retour, une idée ou simplement l’envie de parcourir le code ?
+        </p>
+        <a
+          class="primary-link"
+          href="https://github.com/SynthSpecter"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <span data-i18n="openGithub">Visiter mon GitHub</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        <span>© <span id="current-year">2026</span> SynthSpecter.</span>
+        <span data-i18n="footerMade">Conçu à mon rythme, signal après signal.</span>
+      </p>
+      <a href="#top" data-i18n="backToTop">Retour en haut</a>
+    </footer>
+
+    <!-- FR : Les annonces dynamiques restent discrètes pour les lecteurs d'écran. -->
+    <!-- EN: Dynamic announcements remain discreet for screen readers. -->
+    <p class="visually-hidden" id="live-region" aria-live="polite"></p>
+
+    <!-- FR : Les scripts classiques autorisent aussi l'ouverture directe du fichier HTML. -->
+    <!-- EN: Classic scripts also allow the HTML file to be opened directly. -->
+    <script src="scripts/projects.js"></script>
+    <script src="scripts/translations.js"></script>
+    <script src="scripts/script.js"></script>
+  </body>
 </html>

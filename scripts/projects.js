@@ -1,0 +1,192 @@
+/**
+ * FR : Catalogue éditorial des projets restaurés et de leurs captures locales.
+ * EN: Editorial catalog of restored projects and their local screenshots.
+ */
+window.PORTFOLIO_PROJECTS = [
+  {
+    id: 'retro-animation',
+    name: 'Synthverse',
+    repository: 'https://github.com/SynthSpecter/retro-animation',
+    image: 'assets/images/projects/retro-animation.png',
+    category: 'experience',
+    featureRank: 1,
+    tags: ['Canvas', 'Web Audio', 'Timeline'],
+    description: {
+      fr: "Une anthologie animée de 69 secondes qui rassemble l'identité visuelle de tout l'univers SynthSpecter.",
+      en: 'A 69-second animated anthology that brings the visual identity of the entire SynthSpecter universe together.',
+    },
+  },
+  {
+    id: 'bank-wave',
+    name: 'bank-wave',
+    repository: 'https://github.com/SynthSpecter/bank-wave',
+    image: 'assets/images/projects/bank-wave.png',
+    category: 'tool',
+    featureRank: 3,
+    tags: ['Budget', 'LocalStorage', 'Data UI'],
+    description: {
+      fr: 'Un tableau de bord bancaire local pour suivre opérations, budgets et suggestions sans transmettre ses données.',
+      en: 'A local banking dashboard for tracking transactions, budgets and suggestions without sending personal data away.',
+    },
+  },
+  {
+    id: 'synth-run',
+    name: 'Synth Run',
+    repository: 'https://github.com/SynthSpecter/synth-run',
+    image: 'assets/images/projects/synth-run.png',
+    category: 'game',
+    tags: ['Arcade', 'Canvas', 'ZQSD'],
+    description: {
+      fr: "Une course synthwave où l'on évite voitures, cônes et flaques pour tenir la route le plus longtemps possible.",
+      en: 'A synthwave racer about avoiding cars, cones and oil slicks to stay on the road for as long as possible.',
+    },
+  },
+  {
+    id: 'synth-shoot',
+    name: 'Synth Shoot',
+    repository: 'https://github.com/SynthSpecter/synth-shoot',
+    image: 'assets/images/projects/synth-shoot.png',
+    category: 'game',
+    featureRank: 2,
+    tags: ['Shooter', 'Canvas', 'Game Loop'],
+    description: {
+      fr: 'Un shooter spatial complet avec vagues progressives, bonus, drones ennemis et boucle de jeu structurée.',
+      en: 'A complete space shooter with progressive waves, power-ups, enemy drones and a structured game loop.',
+    },
+  },
+  {
+    id: 'synth-minesweeper',
+    name: 'Synth Minesweeper',
+    repository: 'https://github.com/SynthSpecter/synth-minesweeper',
+    image: 'assets/images/projects/synth-minesweeper.png',
+    category: 'game',
+    featureRank: 5,
+    tags: ['Puzzle', 'Grid Logic', 'Scores'],
+    description: {
+      fr: 'Un démineur rétro complet avec premier clic protégé, difficultés, drapeaux, chrono et meilleurs temps.',
+      en: 'A complete retro Minesweeper with a protected first move, difficulty levels, flags, timer and best times.',
+    },
+  },
+  {
+    id: 'synth-weather-app',
+    name: 'Synth Weather',
+    repository: 'https://github.com/SynthSpecter/synth-weather-app',
+    image: 'assets/images/projects/synth-weather-app.png',
+    category: 'tool',
+    tags: ['Weather API', 'Geolocation', 'Forecast'],
+    description: {
+      fr: 'Une météo locale avec recherche de ville, géolocalisation, conditions actuelles et prévisions sur cinq jours.',
+      en: 'A weather app with city search, geolocation, current conditions and a five-day forecast.',
+    },
+  },
+  {
+    id: 'agregator',
+    name: 'Agregator',
+    repository: 'https://github.com/SynthSpecter/agregator',
+    image: 'assets/images/projects/agregator.png',
+    category: 'tool',
+    tags: ['RSS', 'Node.js', 'Filters'],
+    description: {
+      fr: "Un agrégateur RSS qui centralise les sources, filtre les articles et conserve lectures et favoris.",
+      en: 'An RSS aggregator that centralizes sources, filters articles and remembers read items and favorites.',
+    },
+  },
+  {
+    id: 'angry-tanks',
+    name: 'Angry Tanks',
+    repository: 'https://github.com/SynthSpecter/angry-tanks',
+    image: 'assets/images/projects/angry-tanks.png',
+    category: 'game',
+    tags: ['Arcade', 'Physics', 'AI'],
+    description: {
+      fr: "Un duel de tanks en Canvas face à une IA, avec projectiles, caisses, modules et arène destructible.",
+      en: 'A Canvas tank duel against AI with projectiles, crates, modules and a destructible arena.',
+    },
+  },
+  {
+    id: 'browser-classing',
+    name: 'Browser Classing',
+    repository: 'https://github.com/SynthSpecter/browser-classing',
+    image: 'assets/images/projects/browser-classing.png',
+    category: 'tool',
+    tags: ['File Browser', 'Node.js', 'Security'],
+    description: {
+      fr: 'Un explorateur web pour parcourir une racine locale contrôlée, filtrer, classer et prévisualiser ses fichiers.',
+      en: 'A web file explorer for browsing a controlled local root, filtering, sorting and previewing files.',
+    },
+  },
+  {
+    id: 'diet',
+    name: 'Diet Tracker',
+    repository: 'https://github.com/SynthSpecter/diet',
+    image: 'assets/images/projects/diet.png',
+    category: 'tool',
+    tags: ['Nutrition', 'History', 'LocalStorage'],
+    description: {
+      fr: 'Un suivi alimentaire local pour calculer calories et macronutriments, comparer ses objectifs et lire son historique.',
+      en: 'A local food tracker for calculating calories and macros, comparing goals and reviewing history.',
+    },
+  },
+  {
+    id: 'calculator-synthwave',
+    name: 'Calculator Synthwave',
+    repository: 'https://github.com/SynthSpecter/calculator-synthwave',
+    image: 'assets/images/projects/calculator-synthwave.png',
+    category: 'tool',
+    tags: ['Calculator', 'Parser', 'History'],
+    description: {
+      fr: 'Une calculatrice sans eval avec mémoire, fonctions rapides, historique cliquable et deux thèmes.',
+      en: 'An eval-free calculator with memory, quick functions, clickable history and two themes.',
+    },
+  },
+  {
+    id: 'force-four',
+    name: 'Force Four',
+    repository: 'https://github.com/SynthSpecter/force-four',
+    image: 'assets/images/projects/force-four.png',
+    category: 'game',
+    tags: ['Connect Four', 'AI', 'Minimax'],
+    description: {
+      fr: 'Un Puissance 4 local jouable à deux ou contre plusieurs niveaux d’IA, avec scores et annulation.',
+      en: 'A local Connect Four game for two players or multiple AI levels, with scoring and undo.',
+    },
+  },
+  {
+    id: 'synth-pendu',
+    name: "Le Synth' Pendu",
+    repository: 'https://github.com/SynthSpecter/le-synth--pendu',
+    image: 'assets/images/projects/synth-pendu.png',
+    category: 'game',
+    tags: ['Word Game', 'Duel', 'Vocabulary'],
+    description: {
+      fr: 'Un jeu du pendu en solo ou duel local, avec difficultés, indices, catégories et clavier complet.',
+      en: 'A Hangman game for solo or local duel play, with difficulty levels, hints, categories and full keyboard support.',
+    },
+  },
+  {
+    id: 'pw-generator',
+    name: 'PW Generator',
+    repository: 'https://github.com/SynthSpecter/pw-generator',
+    image: 'assets/images/projects/pw-generator.png',
+    category: 'tool',
+    tags: ['Web Crypto', 'Privacy', 'Security'],
+    description: {
+      fr: 'Un générateur sécurisé de mots de passe, phrases de passe et codes qui ne conserve jamais les secrets.',
+      en: 'A secure password, passphrase and PIN generator that never stores generated secrets.',
+    },
+  },
+  {
+    id: 'qr-generator',
+    name: 'QR Generator',
+    repository: 'https://github.com/SynthSpecter/QR-generator',
+    image: 'assets/images/projects/qr-generator.png',
+    category: 'tool',
+    featureRank: 4,
+    tags: ['QR', 'Export', 'Privacy'],
+    description: {
+      fr: 'Un studio QR local pour créer, personnaliser, exporter et lire plusieurs formats de données.',
+      en: 'A local QR studio for creating, customizing, exporting and reading several data formats.',
+    },
+  },
+]
+
